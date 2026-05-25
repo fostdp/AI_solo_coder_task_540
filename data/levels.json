@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "初级",
+    "time_limit": 60,
+    "ovule_position": "{\"x\":700,\"y\":300}",
+    "start_position": "{\"x\":100,\"y\":300}",
+    "obstacles": "[]",
+    "concentration_field": "{\"centerX\":700,\"centerY\":300,\"maxValue\":100,\"decayRate\":0.001}",
+    "created_at": "2026-05-15T12:08:29.839Z"
+  },
+  {
+    "id": 2,
+    "name": "中级",
+    "time_limit": 45,
+    "ovule_position": "{\"x\":700,\"y\":300}",
+    "start_position": "{\"x\":100,\"y\":300}",
+    "obstacles": "[{\"type\":\"circle\",\"x\":400,\"y\":300,\"radius\":50}]",
+    "concentration_field": "{\"centerX\":700,\"centerY\":300,\"maxValue\":100,\"decayRate\":0.0015}",
+    "created_at": "2026-05-15T12:08:29.840Z"
+  },
+  {
+    "id": 3,
+    "name": "高级",
+    "time_limit": 30,
+    "ovule_position": "{\"x\":700,\"y\":300}",
+    "start_position": "{\"x\":100,\"y\":300}",
+    "obstacles": "[{\"type\":\"circle\",\"x\":300,\"y\":200,\"radius\":40},{\"type\":\"circle\",\"x\":500,\"y\":400,\"radius\":45}]",
+    "concentration_field": "{\"centerX\":700,\"centerY\":300,\"maxValue\":100,\"decayRate\":0.002}",
+    "created_at": "2026-05-15T12:08:29.840Z"
+  }
+]
